@@ -1,0 +1,15 @@
+# Core dependencies
+torch>=2.0.0
+torchaudio>=2.0.0
+
+# Audio processing
+librosa>=0.10.0
+musdb>=0.4.0
+
+# Utilities
+numpy>=1.23.0
+tqdm>=4.65.0
+
+# Optional: For better performance monitoring
+# tensorboard>=2.12.0
+# wandb>=0.15.0
